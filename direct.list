@@ -36,3 +36,7 @@ DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,msftconnecttest.com
+
+# 米哈游 / 米游社
+DOMAIN-SUFFIX,miyoushe.com
+DOMAIN-SUFFIX,mihoyo.com
