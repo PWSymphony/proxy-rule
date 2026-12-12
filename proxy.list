@@ -89,3 +89,23 @@ DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,github.io
+
+# YouTube
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,yt.be
+
+# Meta / Facebook
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+
+# Cloudflare 验证
+DOMAIN-SUFFIX,challenges.cloudflare.com
+
+# VPS / 代理工具与规则源
+DOMAIN-SUFFIX,bandwagonhost.com
+DOMAIN-SUFFIX,bwh81.net
+DOMAIN-SUFFIX,nsloon.com
+DOMAIN-SUFFIX,kelee.one

@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,alimama.com
 DOMAIN-SUFFIX,etao.com
 DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,goofish.com
 
 # 5dm.link
 DOMAIN-SUFFIX,5dm.link
@@ -39,3 +40,85 @@ DOMAIN-SUFFIX,msftconnecttest.com
 # 米哈游 / 米游社
 DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,mihoyo.com
+
+# Apple / iCloud 基础服务直连
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,aaplimg.com
+
+# 知乎（含视频 CDN，防止走代理）
+DOMAIN-SUFFIX,zhihu.com
+DOMAIN-SUFFIX,zhimg.com
+DOMAIN-SUFFIX,vzuu.com
+
+# 金十数据
+DOMAIN-SUFFIX,jin10.com
+
+# 金融 / 行情 / 国内银行
+DOMAIN-SUFFIX,xueqiu.com
+DOMAIN-SUFFIX,imedao.com
+DOMAIN-SUFFIX,10jqka.com.cn
+DOMAIN-SUFFIX,thsi.cn
+DOMAIN-SUFFIX,hexin.cn
+DOMAIN-SUFFIX,boc.cn
+DOMAIN-SUFFIX,cmbchina.com
+DOMAIN-SUFFIX,cmbimg.com
+DOMAIN-SUFFIX,cmbimg.cn
+
+# 哔哩哔哩
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,hdslb.com
+
+# 常用国内社交 / 电商 / 资讯
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,yangkeduo.com
+DOMAIN-SUFFIX,coolapk.com
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,baidu.com
+
+# 字节 / 抖音系
+DOMAIN-SUFFIX,volces.com
+DOMAIN-SUFFIX,bytetos.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteeffecttos.com
+
+# 智能家居（小米 / 米家 / 海尔 / 涂鸦）
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,mijia.tech
+DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,tuyacn.com
+
+# 出行 / 航旅 / 政务
+DOMAIN-SUFFIX,12306.cn
+DOMAIN-SUFFIX,ctrip.com
+DOMAIN-SUFFIX,tripcdn.cn
+DOMAIN-SUFFIX,umetrip.com
+DOMAIN-SUFFIX,xiaojukeji.com
+DOMAIN-SUFFIX,diditaxi.com.cn
+DOMAIN-SUFFIX,didistatic.com
+DOMAIN-SUFFIX,udache.com
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,zjzwfw.gov.cn
+DOMAIN-SUFFIX,radio.cn
