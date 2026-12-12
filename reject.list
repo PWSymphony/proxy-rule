@@ -1,6 +1,49 @@
-# 哔哩哔哩 PCDN 拦截
+# ==============================================================================
+# 拦截规则列表
+# 建议：在 Loon 远程规则中开启并【置顶】，策略设为 REJECT（不要用 REJECT-DROP，
+# 以便 App 毫秒级收到拒绝并立即回落官方 CDN / 系统 DNS，避免等待连接超时）
+# ==============================================================================
+
+# --- 哔哩哔哩 PCDN 拦截（阻止后自动回退官方 upos CDN，减少连接数和上传占用）---
+# B站 PCDN 通用调度域名
 DOMAIN-WILDCARD,*pcdn*.biliapi.net
+# B站 MCDN / 网心云 PCDN 节点（日志中 :8082 多次触发）
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
+# B站 MCDN 备用域名
 DOMAIN-SUFFIX,mcdn.bilivideo.com
+# B站 PCDN 节点域名
 DOMAIN-SUFFIX,szbdyd.com
+# B站 PCDN 边缘节点（日志中 :4483 触发）
 DOMAIN-SUFFIX,mountaintoys.cn
+
+# --- 小红书 / 网心云 / 星域云 PCDN 拦截（解决 450+ 并发 UDP 风暴与 Loon 内存临界丢包）---
+# 网心云 / 星域云 PCDN 调度与 SDK（日志中 xyp-n.kuiniuca.com:6896、sdk1xyajs.data.kuiniuca.com）
+DOMAIN-SUFFIX,kuiniuca.com
+# 小红书内嵌 PCDN 调度接口（日志中 sd-gl.xinqiucc.com）
+DOMAIN-SUFFIX,xinqiucc.com
+# 小红书内嵌 PCDN 调度接口（日志中 sd-gl.comfylink.com）
+DOMAIN-SUFFIX,comfylink.com
+# PCDN SDK 配置下发接口（日志中 sdkgen.data.tianwenca.com）
+DOMAIN-SUFFIX,tianwenca.com
+
+# --- 补全漏网 HTTPDNS 拦截（弥补 Block_HTTPDNS.lpx 未覆盖 IP，强制 App 回落系统 DNS）---
+# 哔哩哔哩 HTTPDNS 服务器 IP（移动节点）
+IP-CIDR,117.185.228.108/32,no-resolve
+# 哔哩哔哩 HTTPDNS 服务器 IP（华为云节点）
+IP-CIDR,122.9.7.134/32,no-resolve
+# 哔哩哔哩 HTTPDNS 服务器 IP（华为云节点）
+IP-CIDR,116.63.10.135/32,no-resolve
+# 哔哩哔哩 HTTPDNS 服务器 IP（移动节点）
+IP-CIDR,117.144.238.29/32,no-resolve
+# 阿里云 HTTPDNS 服务器 IP（插件仅拦截了 203.107.1.0/24）
+IP-CIDR,203.107.63.66/32,no-resolve
+# 腾讯云 / DNSPod HTTPDNS 服务器 IP（需本列表置顶于 Tencent.lsr 之前）
+IP-CIDR,119.29.29.88/32,no-resolve
+
+# --- 广告归因 / 设备指纹埋点拦截（减少无效代理连接与隐私上报）---
+# 数盟设备指纹 SDK（日志中 ipv6.shuzilm.cn 误走代理、idfa2/cbsipv4 频繁上报）
+DOMAIN-SUFFIX,shuzilm.cn
+# Facebook 广告归因埋点（打开长桥证券时触发 15 次海外代理请求）
+DOMAIN,ep2.facebook.com
+# Singular 广告归因追踪 SDK（日志中长桥证券触发 skan.singular.net）
+DOMAIN-SUFFIX,singular.net

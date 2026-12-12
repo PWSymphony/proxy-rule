@@ -1,7 +1,9 @@
-# Longbridge
+# Longbridge（长桥证券直连规则）
 DOMAIN-SUFFIX,lbkrs.com
 DOMAIN-SUFFIX,longbridge.app
 DOMAIN-SUFFIX,longbridge.global
 DOMAIN-SUFFIX,longportapp.com
 DOMAIN-SUFFIX,longbridge.com
 DOMAIN-SUFFIX,longbridgeapp.com
+# 长桥证券关联基础设施域名（日志中 longbridge.app.wbrks.com 此前回落 GEOIP,cn）
+DOMAIN-SUFFIX,wbrks.com

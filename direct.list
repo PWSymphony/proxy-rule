@@ -67,10 +67,16 @@ DOMAIN-SUFFIX,imedao.com
 DOMAIN-SUFFIX,10jqka.com.cn
 DOMAIN-SUFFIX,thsi.cn
 DOMAIN-SUFFIX,hexin.cn
+# 同花顺关联回放/行情服务（playback-hw.myhithink.com）
+DOMAIN-SUFFIX,myhithink.com
 DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,cmbchina.com
 DOMAIN-SUFFIX,cmbimg.com
 DOMAIN-SUFFIX,cmbimg.cn
+# 中国建设银行 App 与静态资源（日志 57 次回落 GEOIP）
+DOMAIN-SUFFIX,ccb.com
+# 中国建设银行 .cn 服务域名（xc.mobile3.ccb.cn）
+DOMAIN-SUFFIX,ccb.cn
 
 # 哔哩哔哩
 DOMAIN-SUFFIX,bilibili.com
@@ -80,7 +86,7 @@ DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,hdslb.com
 
-# 常用国内社交 / 电商 / 资讯
+# 常用国内社交 / 电商 / 资讯 / 音乐
 DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,pinduoduo.com
@@ -88,11 +94,45 @@ DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,coolapk.com
 DOMAIN-SUFFIX,jd.com
+# 京东图片与静态资源 CDN（日志 22 次回落 GEOIP）
+DOMAIN-SUFFIX,360buyimg.com
+# 京东云对象存储 OSS（日志 5 次回落 GEOIP）
+DOMAIN-SUFFIX,jdcloud-oss.com
+# 京东视频点播 CDN（vod/jvod.300hu.com）
+DOMAIN-SUFFIX,300hu.com
+# 京东支付（aks.jdpay.com）
+DOMAIN-SUFFIX,jdpay.com
+# 京东网络诊断域名（修复原日志落入 FINAL 误走代理）
+DOMAIN-SUFFIX,jddebug.com
 DOMAIN-SUFFIX,163.com
+# 网易云音乐音频与图片 CDN（日志 21 次回落 GEOIP）
+DOMAIN-SUFFIX,126.net
+# 网易静态资源与代理服务（wannos/wanproxy.127.net）
+DOMAIN-SUFFIX,127.net
+# 网易系服务域名
+DOMAIN-SUFFIX,netease.com
+# 网易云信 IM 通讯
+DOMAIN-SUFFIX,netease.im
+# 网易易盾风控服务（ac.dun.163yun.com）
+DOMAIN-SUFFIX,163yun.com
+# 脉脉 App 主接口与资源域名（日志 44 次回落 GEOIP）
+DOMAIN-SUFFIX,taou.com
+# 脉脉主域名
+DOMAIN-SUFFIX,maimai.cn
 DOMAIN-SUFFIX,baidu.com
 
-# 字节 / 抖音系
+# 字节 / 抖音系 / 火山引擎
 DOMAIN-SUFFIX,volces.com
+# 火山引擎应用埋点与配置（日志 7 次回落 GEOIP）
+DOMAIN-SUFFIX,volceapplog.com
+# 火山引擎视频与内容 CDN
+DOMAIN-SUFFIX,volccdn.com
+# 火山引擎视频点播
+DOMAIN-SUFFIX,volcvod.com
+# 火山引擎图片服务
+DOMAIN-SUFFIX,volcimagex.net
+# 字节静态资源 CDN（lf-cdn-tos.bytescm.com）
+DOMAIN-SUFFIX,bytescm.com
 DOMAIN-SUFFIX,bytetos.com
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,douyinvod.com
@@ -108,9 +148,13 @@ DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,haier.net
+# 海尔智家 / 海尔商城（m.ehaier.com）
+DOMAIN-SUFFIX,ehaier.com
+# 海尔社区（www.haiershequ.com）
+DOMAIN-SUFFIX,haiershequ.com
 DOMAIN-SUFFIX,tuyacn.com
 
-# 出行 / 航旅 / 政务
+# 出行 / 航旅 / 政务 / 民生
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,ctrip.com
 DOMAIN-SUFFIX,tripcdn.cn
@@ -121,4 +165,51 @@ DOMAIN-SUFFIX,didistatic.com
 DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,cmpassport.com
 DOMAIN-SUFFIX,zjzwfw.gov.cn
+# 浙江政务服务网 / 浙里办关联接口
+DOMAIN-SUFFIX,zj.gov.cn
+# 国家税务总局 / 个人所得税 App（日志 36 次回落 GEOIP）
+DOMAIN-SUFFIX,chinatax.gov.cn
+# 市民卡服务（taichu/static/fp.96225.com）
+DOMAIN-SUFFIX,96225.com
 DOMAIN-SUFFIX,radio.cn
+
+# 运营商（中国移动 / 咪咕 / 中国电信）
+# 中国移动 App 与和彩云（日志 40 次回落 GEOIP）
+DOMAIN-SUFFIX,10086.cn
+# 中国移动业务域名（yxfk.market.chinamobile.com）
+DOMAIN-SUFFIX,chinamobile.com
+# 中国移动在线服务（10086.online-cmcc.cn）
+DOMAIN-SUFFIX,online-cmcc.cn
+# 中国移动 APM 监控（dc.cmicapm.com）
+DOMAIN-SUFFIX,cmicapm.com
+# 咪咕视频（日志 15 次回落 GEOIP）
+DOMAIN-SUFFIX,miguvideo.com
+# 咪咕业务域名（uem.migu.cn）
+DOMAIN-SUFFIX,migu.cn
+# 中国移动 MM 服务（da.mmarket.com）
+DOMAIN-SUFFIX,mmarket.com
+# 中国移动 139 邮箱与云盘（日志 8 次回落 GEOIP）
+DOMAIN-SUFFIX,139.com
+# 中国电信天翼登录认证（open.e.189.cn）
+DOMAIN-SUFFIX,189.cn
+# 电信系号码认证服务（iuni.telecome.cn）
+DOMAIN-SUFFIX,telecome.cn
+
+# 国内推送 / 客服 / 证书校验等通用基础 SDK
+# 极光推送国内 IPv6 配置（修复原日志 config.jpush-ipv6.cn 误走代理）
+DOMAIN-SUFFIX,jpush-ipv6.cn
+# 极光推送主服务域名
+DOMAIN-SUFFIX,jiguang.cn
+# 个推消息推送 SDK（ido/b-gtc.gepush.com）
+DOMAIN-SUFFIX,gepush.com
+# 个推关联推送域名
+DOMAIN-SUFFIX,easytomessage.com
+# 第三方移动 SDK 配置与鉴权服务（日志 13 次回落 GEOIP）
+DOMAIN-SUFFIX,zztfly.com
+# 智齿在线客服系统（api.sobot.com）
+DOMAIN-SUFFIX,sobot.com
+# DigiCert 中国区 OCSP 证书状态校验（ocsp.digicert.cn）
+DOMAIN-SUFFIX,digicert.cn
+
+# 国内顶级域名兜底（置于 direct.list 末尾：排在代理规则之后、GEOIP,cn 之前，防国内 IPv6 .cn 域名漏网走代理）
+DOMAIN-SUFFIX,cn
