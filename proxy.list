@@ -73,7 +73,16 @@ DOMAIN-SUFFIX,hanime1.me
 DOMAIN-SUFFIX,t.co
 
 # Arena
-DOMAIN-KEYWORD,arena
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,arena.ai
+
+# OneDrive / Microsoft 海外服务
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,storage.live.com
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,oneclient.sfx.ms
+DOMAIN-SUFFIX,copilot.microsoft.com
 
 # GitHub
 DOMAIN-SUFFIX,github.com
