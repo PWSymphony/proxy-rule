@@ -211,5 +211,10 @@ DOMAIN-SUFFIX,sobot.com
 # DigiCert 中国区 OCSP 证书状态校验（ocsp.digicert.cn）
 DOMAIN-SUFFIX,digicert.cn
 
+# 家庭 NAS / 飞牛 fnOS（IPv6 直连，避免走代理丢失 IPv6 或绕路）
+DOMAIN-SUFFIX,wjpnas.dynv6.net
+DOMAIN-SUFFIX,fnnas.com
+DOMAIN-SUFFIX,fnos.net
+
 # 国内顶级域名兜底（置于 direct.list 末尾：排在代理规则之后、GEOIP,cn 之前，防国内 IPv6 .cn 域名漏网走代理）
 DOMAIN-SUFFIX,cn
