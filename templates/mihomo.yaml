@@ -1,0 +1,83 @@
+# ==============================================================================
+# Mihomo (Clash Meta) 通用配置模板
+# 搭配 NAS 上的 Sub-Store「文件 (Files)」使用：
+#   - 方式 1（推荐，新版 Sub-Store 零脚本）：
+#     新建文件 → 类型选「Mihomo 配置」→ 绑定订阅 my-vps → 添加「脚本操作」填入本文件远程 URL
+#   - 方式 2（通用文件 + 注入脚本）：
+#     新建文件 → 类型选「通用文件」→ 远程来源填本文件 URL → 添加「脚本操作」填入 scripts/substore-mihomo.js 的远程 URL
+# ==============================================================================
+
+mixed-port: 7897
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+tcp-concurrent: true
+find-process-mode: strict
+
+proxy-groups:
+  # 策略组名称避免与节点名（如 zgo / bwg）重名，防止 Clash Verge Rev v2.6.0 前端 resolveChain 死循环
+  - name: PROXY
+    type: select
+    include-all-proxies: true
+
+  - name: ZGO-Group
+    type: select
+    include-all-proxies: true
+    filter: "(?i)^zgo(-|$)"
+    empty-fallback: REJECT
+
+  - name: v6
+    type: select
+    include-all-proxies: true
+    filter: "(?i)^bwg(-|$)"
+    empty-fallback: REJECT
+
+rule-providers:
+  personal-direct:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/PWSymphony/proxy-rule/main/direct.list
+    interval: 86400
+
+  personal-proxy:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/PWSymphony/proxy-rule/main/proxy.list
+    interval: 86400
+
+  personal-bwg:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/PWSymphony/proxy-rule/main/bwg.list
+    interval: 86400
+
+  personal-longbridge:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/PWSymphony/proxy-rule/main/longbridge.list
+    interval: 86400
+
+  personal-reject:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/PWSymphony/proxy-rule/main/reject.list
+    interval: 86400
+
+rules:
+  # - RULE-SET,personal-reject,REJECT
+  - RULE-SET,personal-bwg,v6
+  - RULE-SET,personal-proxy,PROXY
+  - RULE-SET,personal-direct,DIRECT
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT,no-resolve
+  - GEOSITE,apple,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOSITE,geolocation-!cn,PROXY    # 先拦截常见海外/被墙站点，避免本地 DNS 污染
+  - GEOIP,CN,DIRECT                  # 去掉 no-resolve，自动把 acghelper.com 这类解析到大陆 IP 的小众站直连
+  - MATCH,PROXY
