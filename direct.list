@@ -3,7 +3,7 @@ DOMAIN-SUFFIX,agoda.com
 DOMAIN-SUFFIX,agoda.net
 DOMAIN-SUFFIX,agoda-emails.com
 
-# 淘宝 / 天猫 / 阿里系直连
+# 淘宝 / 天猫 / 阿里系 / 高德直连
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,tmall.com
 DOMAIN-SUFFIX,alicdn.com
@@ -12,6 +12,8 @@ DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,cainiao.com
 DOMAIN-SUFFIX,1688.com
@@ -19,6 +21,29 @@ DOMAIN-SUFFIX,alimama.com
 DOMAIN-SUFFIX,etao.com
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,goofish.com
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
+DOMAIN-SUFFIX,koubei.com
+DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,youku.com
+DOMAIN-SUFFIX,ele.me
+
+# 腾讯系核心直连（替代巨型 Tencent.lsr 订阅，减少规则体积）
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,tencent-cloud.net
+DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,servicewechat.com
+
+# 国内加密 DNS（保障个人阿里云 DoH/DoQ 与 DNSPod 永远直连）
+DOMAIN-SUFFIX,alidns.com
+DOMAIN-SUFFIX,doh.pub
+DOMAIN-SUFFIX,dnspod.cn
 
 # 5dm.link
 DOMAIN-SUFFIX,5dm.link
@@ -120,8 +145,17 @@ DOMAIN-SUFFIX,taou.com
 # 脉脉主域名
 DOMAIN-SUFFIX,maimai.cn
 DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,dianping.com
 
-# 字节 / 抖音系 / 火山引擎
+# 字节 / 抖音系 / 飞书 / 豆包 / 火山引擎
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,larkoffice.com
 DOMAIN-SUFFIX,volces.com
 # 火山引擎应用埋点与配置（日志 7 次回落 GEOIP）
 DOMAIN-SUFFIX,volceapplog.com
@@ -146,6 +180,8 @@ DOMAIN-SUFFIX,byteeffecttos.com
 # 智能家居（小米 / 米家 / 海尔 / 涂鸦）
 DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,haier.net
 # 海尔智家 / 海尔商城（m.ehaier.com）
