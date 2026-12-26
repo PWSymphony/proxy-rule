@@ -5,8 +5,8 @@
 # ==============================================================================
 
 # --- 哔哩哔哩 PCDN 拦截（阻止后自动回退官方 upos CDN，减少连接数和上传占用）---
-# B站 PCDN 通用调度域名
-DOMAIN-WILDCARD,*pcdn*.biliapi.net
+# B站 PCDN 通用调度域名（使用 DOMAIN-SUFFIX 以同时兼容 Loon 与全版本 Clash/Mihomo）
+DOMAIN-SUFFIX,pcdn.biliapi.net
 # B站 MCDN / 网心云 PCDN 节点（日志中 :8082 多次触发）
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 # B站 MCDN 备用域名
