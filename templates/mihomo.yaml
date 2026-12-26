@@ -15,6 +15,44 @@ ipv6: true
 tcp-concurrent: true
 find-process-mode: strict
 
+dns:
+  enable: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "*.arpa"
+    - "+.wjpnas.dynv6.net"
+    - "+.dynv6.net"
+    - "time.*.com"
+    - "ntp.*.com"
+    - "+.market.xiaomi.com"
+    - "localhost.ptlogin2.qq.com"
+    - "*.msftncsi.com"
+    - "www.msftconnecttest.com"
+  default-nameserver:
+    - system
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  direct-nameserver:
+    - system
+  direct-nameserver-follow-policy: true
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  nameserver-policy:
+    # 家里路由器 (192.168.6.1) 已将 wjpnas.dynv6.net 劫持为局域网 192.168.6.121：
+    # 强制走 system DNS —— 在家自动走局域网直连，出门自动解析为公网 IPv6，无需手动切换
+    "+.wjpnas.dynv6.net": system
+    "+.dynv6.net": system
+    "+.lan": system
+    "+.local": system
+
 proxy-groups:
   # 策略组名称避免与节点名（如 zgo / bwg）重名，防止 Clash Verge Rev v2.6.0 前端 resolveChain 死循环
   - name: PROXY
