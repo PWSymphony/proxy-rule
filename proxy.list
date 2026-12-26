@@ -131,3 +131,6 @@ DOMAIN-SUFFIX,bandwagonhost.com
 DOMAIN-SUFFIX,bwh81.net
 DOMAIN-SUFFIX,nsloon.com
 DOMAIN-SUFFIX,kelee.one
+
+# Steam 创意工坊 / SteamPipe 内容上传（depot ingest），直连易超时；精确匹配，不影响其他 steamserver.net 直连
+DOMAIN,depot-ingest.discovery.steamserver.net
