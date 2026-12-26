@@ -15,6 +15,11 @@ DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,aliyun.com
 DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,antgroup.com
+DOMAIN-SUFFIX,antfin.com
+DOMAIN-SUFFIX,antfortune.com
+DOMAIN-SUFFIX,aliapp.org
+DOMAIN-SUFFIX,alibabachengdun.com
 DOMAIN-SUFFIX,cainiao.com
 DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,alimama.com
@@ -102,6 +107,8 @@ DOMAIN-SUFFIX,cmbimg.cn
 DOMAIN-SUFFIX,ccb.com
 # 中国建设银行 .cn 服务域名（xc.mobile3.ccb.cn）
 DOMAIN-SUFFIX,ccb.cn
+# 中国银联 / 云闪付聚合收款码（qr.95516.com）
+DOMAIN-SUFFIX,95516.com
 
 # 哔哩哔哩
 DOMAIN-SUFFIX,bilibili.com
@@ -150,6 +157,8 @@ DOMAIN-SUFFIX,weibocdn.com
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
 DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,dpfile.com
 
 # 字节 / 抖音系 / 飞书 / 豆包 / 火山引擎
 DOMAIN-SUFFIX,douyin.com
