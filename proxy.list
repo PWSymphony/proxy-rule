@@ -132,5 +132,7 @@ DOMAIN-SUFFIX,bwh81.net
 DOMAIN-SUFFIX,nsloon.com
 DOMAIN-SUFFIX,kelee.one
 
-# Steam 创意工坊 / SteamPipe 内容上传（depot ingest），直连易超时；精确匹配，不影响其他 steamserver.net 直连
-DOMAIN,depot-ingest.discovery.steamserver.net
+# Steam CM / 创意工坊上传与海外 Fastly 更新源（与 api.steampowered.com 同走代理，避免 CM 跨国调度分裂超时、depot-ingest 上传慢及 Fastly 晚高峰限速；游戏大文件仍由 direct.list 的 steamcontent.com 与国内 CDN 直连）
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN,client-update.steamstatic.com
+DOMAIN-SUFFIX,fastly.steamstatic.com

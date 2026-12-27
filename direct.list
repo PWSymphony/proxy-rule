@@ -53,9 +53,8 @@ DOMAIN-SUFFIX,dnspod.cn
 # 5dm.link
 DOMAIN-SUFFIX,5dm.link
 
-# Steam
+# Steam（游戏下载与非 Fastly 静态资源直连；steamserver.net 与 Fastly 更新源已移至 proxy.list）
 DOMAIN-SUFFIX,steamcontent.com
-DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,steampipe.akamaized.net
