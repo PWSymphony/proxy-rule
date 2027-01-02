@@ -15,11 +15,12 @@ DOMAIN-SUFFIX,lnkd.in
 # Seeking Alpha
 DOMAIN-SUFFIX,seekingalpha.com
 
-# Google / Gemini / Google Cloud / Google Play
+# Google / Gemini / Google Cloud / Google Play / Antigravity WebRTC TURN
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,turns.goog
 
 # OpenAI / ChatGPT
 DOMAIN-SUFFIX,openai.com
